@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuizPulse</string>
+    <string name="app_tagline">Precision 10-Question Technical Quizzes</string>
+
+    <!-- Navigation -->
+    <string name="nav_play">Play</string>
+    <string name="nav_history">History</string>
+    <string name="nav_alerts">Alerts</string>
+
+    <!-- Home Screen -->
+    <string name="home_workspace_badge">LOCAL WORKSPACE</string>
+    <string name="home_hero_title">Sharpen your craft, ten questions at a time.</string>
+    <string name="home_hero_subtitle">Instant answer verification, real-time streak &amp; timer alerts, and full post-round review.</string>
+    <string name="home_start_featured">Start 10-Question Quiz</string>
+    <string name="home_choose_deck">Select a 10-Question Deck</string>
+    <string name="home_timed_mode">20s Timed Mode</string>
+    <string name="home_untimed_mode">Untimed Focus</string>
+    <string name="home_best_score_format">Best: %1$d/%2$d</string>
+    <string name="home_not_attempted">Not attempted yet</string>
+    <string name="home_questions_count">10 Questions</string>
+
+    <!-- Quiz Screen -->
+    <string name="quiz_question_counter">Question %1$d of %2$d</string>
+    <string name="quiz_score_label">Score %1$d</string>
+    <string name="quiz_streak_label">%1$dx Streak</string>
+    <string name="quiz_timer_seconds">%1$ds</string>
+    <string name="quiz_next_question">Next Question</string>
+    <string name="quiz_view_results">View Results</string>
+    <string name="quiz_feedback_correct">Correct answer</string>
+    <string name="quiz_feedback_wrong">Incorrect — review the explanation below</string>
+    <string name="quiz_feedback_timeout">Time expired — answer locked</string>
+    <string name="quiz_exit_dialog_title">Leave active quiz?</string>
+    <string name="quiz_exit_dialog_body">Your current round progress will not be saved.</string>
+    <string name="quiz_exit_confirm">Leave Quiz</string>
+    <string name="quiz_exit_cancel">Keep Playing</string>
+    <string name="quiz_bookmark_cd">Bookmark question</string>
+    <string name="quiz_back_cd">Exit quiz</string>
+
+    <!-- Results Screen -->
+    <string name="results_title">Round Complete</string>
+    <string name="results_score_fraction">%1$d / %2$d</string>
+    <string name="results_accuracy_label">Accuracy</string>
+    <string name="results_best_streak_label">Best Streak</string>
+    <string name="results_time_label">Total Time</string>
+    <string name="results_try_again">Try Again</string>
+    <string name="results_switch_topic">Choose Topic</string>
+    <string name="results_review_heading">Answer Breakdown</string>
+    <string name="results_filter_all">All (%1$d)</string>
+    <string name="results_filter_missed">Missed (%1$d)</string>
+    <string name="results_filter_correct">Correct (%1$d)</string>
+    <string name="results_your_answer">Your pick: %1$s</string>
+    <string name="results_correct_answer">Correct: %1$s</string>
+    <string name="results_unanswered">No selection (timed out)</string>
+
+    <!-- Tier Messages -->
+    <string name="tier_mastery">Flawless mastery. Every single concept locked in.</string>
+    <string name="tier_strong">Strong command of the fundamentals with minimal gaps.</string>
+    <string name="tier_solid">Solid progress. Review the missed explanations to level up.</string>
+    <string name="tier_developing">Good starting baseline. Try another round to build momentum.</string>
+    <string name="tier_practice">Tough round. Use the answer breakdown below and try again.</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Performance History</string>
+    <string name="history_subtitle">Stored locally on this device</string>
+    <string name="history_empty_title">No completed rounds yet</string>
+    <string name="history_empty_body">Complete a 10-question quiz to record real accuracy, streaks, and completion times here.</string>
+    <string name="history_start_first">Start Your First Quiz</string>
+    <string name="history_rounds_completed">Rounds</string>
+    <string name="history_avg_accuracy">Avg Score</string>
+    <string name="history_top_streak">Top Streak</string>
+    <string name="history_recent_sessions">Recent Sessions</string>
+    <string name="history_clear_all">Clear History</string>
+
+    <!-- Real-Time Notifications & Settings Screen -->
+    <string name="alerts_title">Real-Time Alerts</string>
+    <string name="alerts_subtitle">Live session notifications &amp; appearance</string>
+    <string name="alerts_system_status_active">System Notifications Active</string>
+    <string name="alerts_system_status_needed">System Permission Needed</string>
+    <string name="alerts_system_status_muted">System Notifications Paused</string>
+    <string name="alerts_enable_permission">Grant Permission</string>
+    <string name="alerts_send_test">Send Live Test Alert</string>
+    <string name="alerts_mark_all_read">Mark all read</string>
+    <string name="alerts_clear_feed">Clear feed</string>
+    <string name="alerts_preferences_heading">Controls &amp; Interface</string>
+    <string name="alerts_pref_dark_mode">Dark Mode Interface</string>
+    <string name="alerts_pref_dark_mode_desc">High-contrast obsidian studio palette</string>
+    <string name="alerts_pref_timed_mode">20s Question Timer</string>
+    <string name="alerts_pref_timed_mode_desc">Enables countdown timer and 5s warnings</string>
+    <string name="alerts_pref_os_push">Android System Notifications</string>
+    <string name="alerts_pref_os_push_desc">Post real OS notifications for milestones &amp; scores</string>
+    <string name="alerts_pref_streak">Streak Milestone Alerts</string>
+    <string name="alerts_pref_streak_desc">Notify on 3x, 5x, and 10x answer streaks</string>
+    <string name="alerts_pref_timer">Timer Warning Alerts</string>
+    <string name="alerts_pref_timer_desc">Real-time alert when 5 seconds remain</string>
+    <string name="alerts_feed_heading">Live Activity Feed</string>
+    <string name="alerts_empty_title">No alerts recorded yet</string>
+    <string name="alerts_empty_body">Real-time alerts appear here when you hit streaks, finish quizzes, beat personal bests, or trigger a live test.</string>
+    <string name="alerts_dismiss_cd">Dismiss alert</string>
+    <string name="alerts_theme_toggle_cd">Toggle dark or light theme</string>
+    <string name="alerts_bell_cd">Open real-time notifications</string>
+
+    <!-- Notification Channel -->
+    <string name="notification_channel_name">QuizPulse Real-Time Alerts</string>
+    <string name="notification_channel_desc">Instant notifications for quiz streaks, timer alerts, personal bests, and score summaries.</string>
+</resources>

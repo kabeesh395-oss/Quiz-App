@@ -1,0 +1,6 @@
+{
+  "name": "QuizPulse",
+  "description": "Interactive 10-question quiz app with dark mode, instant answer feedback, detailed results review, and real-time notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
